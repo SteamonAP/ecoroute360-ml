@@ -1,0 +1,134 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# ===============================
+# Jupyter / IPython
+# ===============================
+.ipynb_checkpoints/
+.profile_default/
+.ipython/
+
+# ===============================
+# ML / Data
+# ===============================
+data/
+raw_data/
+dataset/
+processed_data/
+interim/
+external/
+
+# Large model artifacts
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.joblib
+*.pkl
+*.pickle
+
+# ===============================
+# Experiments & Logs
+# ===============================
+logs/
+log/
+*.log
+
+# ML experiment tracking
+mlruns/
+wandb/
+tensorboard/
+tb_logs/
+
+# ===============================
+# Build / Distribution
+# ===============================
+build/
+dist/
+*.egg-info/
+
+# ===============================
+# OS / Editor
+# ===============================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ===============================
+# Testing / Coverage
+# ===============================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===============================
+# Config / Secrets
+# ===============================
+.env
+.env.*
+secrets.yml
+config/local.yaml
+
+# ===============================
+# Notebooks output (optional)
+# ===============================
+**/.ipynb_checkpoints/
+
+# ===============================
+# Temporary files
+# ===============================
+tmp/
+temp/
+.cache/
+
+
+# Large dataset files
+dataset.7z
+*.7z
+*.zip
+*.tar.gz
+# Dataset directories (if large)
+dataset/raw/
+dataset/processed/
+# Virtual environment
+venv/
+env/
+ENV/
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+# OS
+.DS_Store
+Thumbs.db
+# Logs
+*.log
+logs/
+# Model checkpoints (if too large)
+# model/checkpoints/
+# *.h5
+# *.pth
